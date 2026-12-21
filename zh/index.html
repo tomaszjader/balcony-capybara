@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BalconyCapybara — 阳台上的水豚</title>
+  <meta name="description" content="来七楼的阳台上认识卡皮和巴拉。滚动页面看短片，听听水豚的声音，再用计时器给自己放个小假。">
+  <meta name="theme-color" content="#fffdf7">
+  <link rel="canonical" href="https://tomaszjader.github.io/balcony-capybara/zh/">
+  <link rel="alternate" hreflang="pl" href="https://tomaszjader.github.io/balcony-capybara/">
+  <link rel="alternate" hreflang="en" href="https://tomaszjader.github.io/balcony-capybara/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tomaszjader.github.io/balcony-capybara/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://tomaszjader.github.io/balcony-capybara/">
+  <meta property="og:url" content="https://tomaszjader.github.io/balcony-capybara/zh/">
+  <meta property="og:title" content="BalconyCapybara — 阳台上的水豚">
+  <meta property="og:description" content="两只水豚，一个橘子，再享受五分钟的宁静。">
+  <meta property="og:image" content="https://tomaszjader.github.io/balcony-capybara/assets/balkon.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../capybara.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css?v=1">
+  <script defer src="../app.js?v=1"></script>
+</head>
+<body id="start">
+<a class="skip" href="#kapibary">跳到正文</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><path d="M2 17h20M6 21h12M6 17a6 6 0 0 1 12 0M12 3v4M3 7l3 3m15-3-3 3M1 13l2 1m20-1-2 1"/></symbol>
+</svg>
+<header>
+  <div class="bar">
+    <a class="brand" href="#start"><img src="../capybara.svg" width="48" height="42" alt="">Balcony<span>Capybara</span></a>
+    <nav id="nav" aria-label="主菜单">
+      <a href="#kapibary">认识它们</a>
+      <a href="#kalkulator">休息计时器</a>
+      <a href="#pytania">常见问题</a>
+      <a class="mobile-contact" href="#kontakt">联系我们</a>
+    </nav>
+    <a href="#kontakt" class="pill top">联系我们 <svg class="up"><use href="#arrow"/></svg></a>
+    <details class="language">
+      <summary aria-label="选择语言"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>中文<i></i></summary>
+      <div>
+        <a href="../" lang="pl" hreflang="pl">Polski</a>
+        <a href="../en/" lang="en" hreflang="en">English</a>
+        <a href="../zh/" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a>
+      </div>
+    </details>
+    <button class="toggle" hidden aria-controls="nav" aria-expanded="false" aria-label="菜单"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section class="reel" aria-label="卡皮和巴拉的早晨">
+    <div class="stage">
+      <div class="scene">
+        <img src="../assets/balkon.jpg" alt="两只水豚从阳台矮墙后探出头来。大水豚头上顶着一个带叶子的橘子。" fetchpriority="high" width="1920" height="1080">
+        <video playsinline preload="none" muted aria-hidden="true"></video>
+      </div>
+      <div class="intro">
+        <div class="kicker"><svg><use href="#sun"/></svg> 七楼的清晨</div>
+        <h1>阳台上的<br><em>水豚</em></h1>
+        <p>卡皮头上顶着一个橘子。<br>巴拉今天休假。</p>
+        <div class="actions">
+          <a class="pill" href="#kapibary">认识它们 <svg class="down"><use href="#arrow"/></svg></a>
+          <button id="listen" hidden><span><svg><use href="#sound"/></svg></span><b>听一听</b></button>
+        </div>
+        <span id="sound-status" role="status"></span>
+      </div>
+      <div class="strip" hidden>
+        <a href="#kapibary" class="scroll"><svg class="down"><use href="#arrow"/></svg>滚动页面，让画面动起来</a>
+        <div class="meter" aria-hidden="true"><span id="time">0:00</span><i></i>0:05</div>
+      </div>
+    </div>
+  </section>
+  <section id="kapibary" class="wrap duo">
+    <figure>
+      <img src="../assets/duet.jpg" alt="卡皮和巴拉趴在盆栽橘子树旁，远处是城市的天际线。" width="800" height="1001" loading="lazy">
+      <figcaption>卡皮和巴拉</figcaption>
+    </figure>
+    <div>
+      <div class="kicker">小区趣事</div>
+      <h2>再等<br><em>五分钟</em></h2>
+      <p>早上七点，阳台上的计时器响了。卡皮该起来给橘子树浇水了，可它刚刚才把一个橘子稳稳地顶在了头上。</p>
+      <p>巴拉蹑手蹑脚地走过来，用鼻子蹭了蹭它的脸颊，又把计时器拨了五分钟。后来，雨替它们浇了树。</p>
+      <a class="link" href="#kalkulator">一起休息一下 <svg class="down"><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+  <section id="kalkulator" class="breaks">
+    <div class="wrap">
+      <div class="kicker">休息时间计算器与计时器</div>
+      <h2>能休息<em>多久？</em></h2>
+      <p>安排好每天的休息次数和时长，算算一共能休息多久，再启动一次倒计时。</p>
+      <form class="calc">
+        <div class="controls">
+          <label for="count">每天休息次数 <output for="count">3</output></label>
+          <input type="range" id="count" min="1" max="10" value="3">
+          <label for="minutes">每次休息时长 <output for="minutes">5 分钟</output></label>
+          <input type="range" id="minutes" min="1" max="30" value="5">
+          <label for="days">天数 <output for="days">7</output></label>
+          <input type="range" id="days" min="1" max="30" value="7">
+          <small>更改每次休息的时长会重置计时器。</small>
+          <button type="reset">恢复默认值</button>
+        </div>
+        <div class="result" aria-live="polite" aria-atomic="true">
+          <h3>休息总时长</h3>
+          <strong id="total">1 小时 45 分钟</strong>
+          <div class="split">每天休息 <b id="daily">15 分钟</b></div>
+          <div class="split">休息总次数 <b id="amount">21</b></div>
+        </div>
+        <div class="timer" hidden>
+          <div class="clock"><span>剩余时间</span><b role="timer" id="clock">05:00</b></div>
+          <div class="track"><progress value="0" max="1" aria-label="本次休息进度"></progress><span id="notice" role="status"></span></div>
+          <button type="button" class="pill" id="play">开始休息</button>
+          <button type="button" id="restart">重新计时</button>
+        </div>
+      </form>
+    </div>
+  </section>
+  <section class="wrap duo faq" id="pytania">
+    <div>
+      <div class="kicker">邻居们的提问</div>
+      <h2>那<em>橘子呢？</em></h2>
+      <details open><summary>哪只是卡皮？</summary>
+        <p>头上顶着橘子的那只。要是橘子掉了，慢悠悠地四处张望的就是卡皮。巴拉通常早就知道橘子滚到哪儿去了。</p></details>
+      <details><summary>水豚真的住在这里吗？</summary>
+        <p>卡皮和巴拉是虚构的邻居。图片和短片由 Higgsfield 生成，没有水豚真的爬上七楼。</p></details>
+      <details><summary>怎么听水豚的声音？</summary>
+        <p>点击页面上方的“听一听”就能播放有声短片。上下滚动页面时，画面会静音倒放或正放。开启减少动态效果后，短片只会在你点击时播放。</p></details>
+      <details><summary>计时器怎么用？</summary>
+        <p>设置每次休息的时长，点击“开始休息”。倒计时可以暂停和继续。请保持页面打开，时间到了，屏幕上会显示提示。</p></details>
+    </div>
+    <figure><img src="../assets/pauza.jpg" alt="阳台小桌上摆着薄荷绿的计时器、两个橘子和一杯柠檬茶。" width="720" height="901" loading="lazy"></figure>
+  </section>
+  <section id="kontakt">
+    <div class="wrap duo">
+      <div><div class="kicker">联系我们</div>
+        <h2>写封信到<br><em>七楼</em></h2>
+        <p>有五分钟属于自己的时间，你会做什么？写信告诉网站作者吧。卡皮和巴拉正在为明天收集点子。</p>
+        <a class="link" href="mailto:tomasz.jader@gmail.com">tomasz.jader@gmail.com <svg class="up"><use href="#arrow"/></svg></a>
+      </div>
+      <form id="letter" hidden>
+        <label for="name">姓名</label><input id="name" autocomplete="given-name" required maxlength="60" placeholder="怎么称呼你？">
+        <label for="message">留言</label><textarea id="message" rows="4" required maxlength="1000" placeholder="亲爱的卡皮和巴拉……"></textarea>
+        <div class="actions"><button type="submit" class="pill">打开邮箱 <svg class="up"><use href="#arrow"/></svg></button>
+        <button id="copy" type="button">复制留言</button></div>
+        <small role="status">请在邮件应用中确认内容并自行发送。</small>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#start"><img src="../capybara.svg" alt="" width="44" height="40">Balcony<span>Capybara</span></a>
+  <a href="https://tomaszjader.github.io/balcony-cat/zh/">BalconyCat ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-pig/zh/">BalconyPig ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-cow/zh/">去 BalconyCow 认识哞哞 ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-farm/zh/">逛逛 BalconyFarm ↗</a>
+  <a href="#start">回到顶部 ↑</a>
+</footer>
+</body>
+</html>

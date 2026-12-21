@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BalconyCapybara — Capybaras on the Balcony</title>
+  <meta name="description" content="Meet Kapi and Bara on the seventh floor. Scroll through their short film, listen to the capybaras and take a break with the balcony timer.">
+  <meta name="theme-color" content="#fffdf7">
+  <link rel="canonical" href="https://tomaszjader.github.io/balcony-capybara/en/">
+  <link rel="alternate" hreflang="pl" href="https://tomaszjader.github.io/balcony-capybara/">
+  <link rel="alternate" hreflang="en" href="https://tomaszjader.github.io/balcony-capybara/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tomaszjader.github.io/balcony-capybara/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://tomaszjader.github.io/balcony-capybara/">
+  <meta property="og:url" content="https://tomaszjader.github.io/balcony-capybara/en/">
+  <meta property="og:title" content="BalconyCapybara — Capybaras on the Balcony">
+  <meta property="og:description" content="Two capybaras, one mandarin and five more minutes of peace.">
+  <meta property="og:image" content="https://tomaszjader.github.io/balcony-capybara/assets/balkon.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../capybara.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css?v=1">
+  <script defer src="../app.js?v=1"></script>
+</head>
+<body id="start">
+<a class="skip" href="#kapibary">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><path d="M2 17h20M6 21h12M6 17a6 6 0 0 1 12 0M12 3v4M3 7l3 3m15-3-3 3M1 13l2 1m20-1-2 1"/></symbol>
+</svg>
+<header>
+  <div class="bar">
+    <a class="brand" href="#start"><img src="../capybara.svg" width="48" height="42" alt="">Balcony<span>Capybara</span></a>
+    <nav id="nav" aria-label="Main menu">
+      <a href="#kapibary">Meet the pair</a>
+      <a href="#kalkulator">Break timer</a>
+      <a href="#pytania">FAQ</a>
+      <a class="mobile-contact" href="#kontakt">Contact</a>
+    </nav>
+    <a href="#kontakt" class="pill top">Contact <svg class="up"><use href="#arrow"/></svg></a>
+    <details class="language">
+      <summary aria-label="Choose language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>EN<i></i></summary>
+      <div>
+        <a href="../" lang="pl" hreflang="pl">Polski</a>
+        <a href="../en/" lang="en" hreflang="en" aria-current="page">English</a>
+        <a href="../zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      </div>
+    </details>
+    <button class="toggle" hidden aria-controls="nav" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section class="reel" aria-label="A morning with Kapi and Bara">
+    <div class="stage">
+      <div class="scene">
+        <img src="../assets/balkon.jpg" alt="Two capybaras peek over a balcony wall. A mandarin with a single leaf sits on the larger one’s head." fetchpriority="high" width="1920" height="1080">
+        <video playsinline preload="none" muted aria-hidden="true"></video>
+      </div>
+      <div class="intro">
+        <div class="kicker"><svg><use href="#sun"/></svg> Morning on the seventh floor</div>
+        <h1>Capybaras <br><em>on the balcony.</em></h1>
+        <p>Kapi has a mandarin on his head.<br>Bara has the day off.</p>
+        <div class="actions">
+          <a class="pill" href="#kapibary">Meet the pair <svg class="down"><use href="#arrow"/></svg></a>
+          <button id="listen" hidden><span><svg><use href="#sound"/></svg></span><b>Listen</b></button>
+        </div>
+        <span id="sound-status" role="status"></span>
+      </div>
+      <div class="strip" hidden>
+        <a href="#kapibary" class="scroll"><svg class="down"><use href="#arrow"/></svg>Scroll to bring the scene to life</a>
+        <div class="meter" aria-hidden="true"><span id="time">0:00</span><i></i>0:05</div>
+      </div>
+    </div>
+  </section>
+  <section id="kapibary" class="wrap duo">
+    <figure>
+      <img src="../assets/duet.jpg" alt="Kapi and Bara rest beside a potted mandarin tree overlooking the city." width="800" height="1001" loading="lazy">
+      <figcaption>Kapi &amp; Bara</figcaption>
+    </figure>
+    <div>
+      <div class="kicker">Around the neighbourhood</div>
+      <h2>Just five<br><em>more minutes.</em></h2>
+      <p>At seven in the morning, the timer went off on the balcony. Kapi was due to water the tree, but he’d just managed to balance a mandarin on his head.</p>
+      <p>Bara tiptoed over, nudged his cheek with her nose and set the timer for another five minutes. The rain took care of the tree.</p>
+      <a class="link" href="#kalkulator">Take a break <svg class="down"><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+  <section id="kalkulator" class="breaks">
+    <div class="wrap">
+      <div class="kicker">Break calculator and timer</div>
+      <h2>How much time <em>for yourself?</em></h2>
+      <p>Plan your breaks, see how much time they add up to and start the timer for one of them.</p>
+      <form class="calc">
+        <div class="controls">
+          <label for="count">Breaks per day <output for="count">3</output></label>
+          <input type="range" id="count" min="1" max="10" value="3">
+          <label for="minutes">Length of each break <output for="minutes">5 min</output></label>
+          <input type="range" id="minutes" min="1" max="30" value="5">
+          <label for="days">Number of days <output for="days">7</output></label>
+          <input type="range" id="days" min="1" max="30" value="7">
+          <small>Changing the break length resets the timer.</small>
+          <button type="reset">Reset</button>
+        </div>
+        <div class="result" aria-live="polite" aria-atomic="true">
+          <h3>Total break time</h3>
+          <strong id="total">1 hr 45 min</strong>
+          <div class="split">Time per day <b id="daily">15 min</b></div>
+          <div class="split">Total breaks <b id="amount">21</b></div>
+        </div>
+        <div class="timer" hidden>
+          <div class="clock"><span>Time remaining</span><b role="timer" id="clock">05:00</b></div>
+          <div class="track"><progress value="0" max="1" aria-label="Current break progress"></progress><span id="notice" role="status"></span></div>
+          <button type="button" class="pill" id="play">Start break</button>
+          <button type="button" id="restart">Reset timer</button>
+        </div>
+      </form>
+    </div>
+  </section>
+  <section class="wrap duo faq" id="pytania">
+    <div>
+      <div class="kicker">Questions from the neighbours</div>
+      <h2>What about <em>the mandarin?</em></h2>
+      <details open><summary>Which one is Kapi?</summary>
+        <p>The one wearing the mandarin. If it falls off, look for the one searching very, very slowly. Bara usually knows where it’s rolled to.</p></details>
+      <details><summary>Do the capybaras really live here?</summary>
+        <p>Kapi and Bara are fictional neighbours. The images and film were made with Higgsfield. No capybara had to climb seven flights of stairs.</p></details>
+      <details><summary>How do I hear the capybaras?</summary>
+        <p>Choose “Listen” at the top to play the film with sound. Scrolling moves the film forwards or backwards in silence. With reduced motion on, the film only plays when you start it.</p></details>
+      <details><summary>How does the timer work?</summary>
+        <p>Set the length of one break and select “Start break”. You can pause and resume the countdown. Keep the page open to see a message when time is up.</p></details>
+    </div>
+    <figure><img src="../assets/pauza.jpg" alt="A mint-green timer, two mandarins and lemon tea on the balcony table." width="720" height="901" loading="lazy"></figure>
+  </section>
+  <section id="kontakt">
+    <div class="wrap duo">
+      <div><div class="kicker">Contact</div>
+        <h2>Post for the<br><em>seventh floor.</em></h2>
+        <p>What do you do with five minutes to yourself? Write to the creator of this page. Kapi and Bara are collecting ideas for tomorrow.</p>
+        <a class="link" href="mailto:tomasz.jader@gmail.com">tomasz.jader@gmail.com <svg class="up"><use href="#arrow"/></svg></a>
+      </div>
+      <form id="letter" hidden>
+        <label for="name">Name</label><input id="name" autocomplete="given-name" required maxlength="60" placeholder="What’s your name?">
+        <label for="message">Message</label><textarea id="message" rows="4" required maxlength="1000" placeholder="Dear Kapi and Bara…"></textarea>
+        <div class="actions"><button type="submit" class="pill">Open email app <svg class="up"><use href="#arrow"/></svg></button>
+        <button id="copy" type="button">Copy message</button></div>
+        <small role="status">You’ll review and send the message in your email app.</small>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#start"><img src="../capybara.svg" alt="" width="44" height="40">Balcony<span>Capybara</span></a>
+  <a href="https://tomaszjader.github.io/balcony-cat/en/">BalconyCat ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-pig/en/">BalconyPig ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-cow/en/">Meet Mućka at BalconyCow ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-farm/en/">Visit BalconyFarm ↗</a>
+  <a href="#start">Back to top ↑</a>
+</footer>
+</body>
+</html>
